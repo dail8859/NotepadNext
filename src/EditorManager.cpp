@@ -391,9 +391,26 @@ void EditorManager::applyEditorTheme(ScintillaNext *editor)
         editor->markerSetBackSelected(i, dark ? 0xCC7A00 : 0x0000FF);
     }
 
-    // Element colors (ARGB 0xAARRGGBB; not affected by styleClearAll)
-    editor->setElementColour(SC_ELEMENT_SELECTION_INACTIVE_BACK, dark ? 0xFF3A3D41 : 0xFFE0E0E0);
-    editor->setElementColour(SC_ELEMENT_CARET_LINE_BACK,         dark ? 0xFF2A2D2E : 0xFFFFE8E8);
+    // Element colors (0xAABBGGRR; not affected by styleClearAll)
+    editor->setElementColour(SC_ELEMENT_SELECTION_INACTIVE_BACK, dark ? 0xFF4F4A45 : 0xFFE0E0E0);
+    editor->setElementColour(SC_ELEMENT_CARET_LINE_BACK,         dark ? 0xFF3A3530 : 0xFFFFE8E8);
+
+    // Scintilla's built-in caret is black and its selection a light grey meant for
+    // white backgrounds; on a dark canvas both vanish, so set visible ones.
+    // Light mode resets them to Scintilla's defaults.
+    const struct { int element; sptr_t dark; } caretAndSelection[] = {
+        { SC_ELEMENT_CARET,                     0xFFFFFFFF }, // white
+        { SC_ELEMENT_CARET_ADDITIONAL,          0xFFC0C0C0 },
+        { SC_ELEMENT_SELECTION_BACK,            0xFFA0631F }, // #1F63A0
+        { SC_ELEMENT_SELECTION_ADDITIONAL_BACK, 0xFF784F26 }, // #264F78
+        { SC_ELEMENT_SELECTION_SECONDARY_BACK,  0xFF5A4A3A },
+    };
+    for (const auto &e : caretAndSelection) {
+        if (dark)
+            editor->setElementColour(e.element, e.dark);
+        else
+            editor->resetElementColour(e.element);
+    }
     editor->setElementColour(SC_ELEMENT_WHITE_SPACE,             dark ? 0xFF505050 : 0xFFD0D0D0);
     editor->setElementColour(SC_ELEMENT_FOLD_LINE,               dark ? 0xFF505050 : 0xFFA0A0A0);
 
