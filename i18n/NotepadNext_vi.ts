@@ -1632,22 +1632,22 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1527"/>
       <source>Sort Lines Ascending</source>
-      <translation type="unfinished"/>
+      <translation>Sắp Xếp Dòng Tăng Dần</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1532"/>
       <source>Sort Lines Descending</source>
-      <translation type="unfinished"/>
+      <translation>Sắp Xếp Dòng Giảm Dần</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1537"/>
       <source>Sort Lines Ascending (Case-Insensitive)</source>
-      <translation type="unfinished"/>
+      <translation>Sắp Xếp Dòng Tăng Dần (Không Phân Biệt Hoa-Thường)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1542"/>
       <source>Sort Lines Descending (Case-Insensitive)</source>
-      <translation type="unfinished"/>
+      <translation>Sắp Xếp Dòng Giảm Dần (Không Phân Biệt Hoa-Thường)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1547"/>
@@ -1672,7 +1672,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1565"/>
       <source>Split editor horizontally (left/right)</source>
-      <translation type="unfinished"/>
+      <translation>Chia trình chỉnh sửa theo chiều ngang (trái/phải)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1573"/>
@@ -1682,17 +1682,17 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1576"/>
       <source>Split editor vertically (top/bottom)</source>
-      <translation type="unfinished"/>
+      <translation>Chia trình chỉnh sửa theo chiều dọc (trên/dưới)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1584"/>
       <source>Select and Find Next</source>
-      <translation type="unfinished"/>
+      <translation>Chọn và Tìm Tiếp Theo</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1592"/>
       <source>Select and Find Previous</source>
-      <translation type="unfinished"/>
+      <translation>Chọn và Tìm Trước Đó</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="481"/>
