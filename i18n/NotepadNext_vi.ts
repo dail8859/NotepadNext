@@ -517,7 +517,7 @@
     <message>
       <location filename="../src/dialogs/FindReplaceDialog.cpp" line="818"/>
       <source>No marks to copy</source>
-      <translation type="unfinished"/>
+      <translation>Không có dấu hiệu nào để sao chép</translation>
     </message>
     <message numerus="yes">
       <location filename="../src/dialogs/FindReplaceDialog.cpp" line="823"/>
@@ -1759,7 +1759,7 @@
       <location filename="../src/dialogs/MainWindow.cpp" line="1565"/>
       <location filename="../src/dialogs/MainWindow.cpp" line="1582"/>
       <source>Rename</source>
-      <translation type="unfinished"/>
+      <translation>Đổi tên</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1582"/>
@@ -1774,7 +1774,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1602"/>
       <source>Are you sure you want to move &lt;b&gt;%1&lt;/b&gt; to the trash?</source>
-      <translation type="unfinished"/>
+      <translation>Bạn có chắc muốn đưa &lt;b&gt;%1&lt;/b&gt; vào thùng rác?</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1612"/>
@@ -1784,7 +1784,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1612"/>
       <source>Something went wrong deleting &lt;b&gt;%1&lt;/b&gt;?</source>
-      <translation type="unfinished"/>
+      <translation>Đã xảy ra lỗi khi xóa &lt;b&gt;%1&lt;/b&gt;?</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1696"/>
@@ -1794,7 +1794,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1964"/>
       <source>&lt;b&gt;%1&lt;/b&gt; has been modified by another program. Do you want to reload it?</source>
-      <translation type="unfinished"/>
+      <translation>&lt;b&gt;%1&lt;/b&gt; đã bị một chương trình khác chỉnh sửa. Bạn có muốn tải lại không?</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1990"/>
@@ -1819,12 +1819,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1994"/>
       <source>Open error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi mở</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1995"/>
       <source>Abort error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi hủy bỏ</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1996"/>
