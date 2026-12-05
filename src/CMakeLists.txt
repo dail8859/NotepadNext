@@ -47,6 +47,7 @@ qt_add_executable(NotepadNext
 	SelectionTracker.h
 	SessionManager.h
 	SpinBoxDelegate.h
+	Theme.h
 	TranslationManager.h
 	UndoAction.h
 	ZoomEventWatcher.h
@@ -92,6 +93,7 @@ qt_add_executable(NotepadNext
 	SelectionTracker.cpp
 	SessionManager.cpp
 	SpinBoxDelegate.cpp
+	Theme.cpp
 	TranslationManager.cpp
 	UndoAction.cpp
 	ZoomEventWatcher.cpp

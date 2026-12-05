@@ -1,0 +1,1489 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+    Dark theme for Notepad Next
+
+    Uses the same format as Notepad++ themes. The language styles were generated from
+    the language definitions in src/languages by scripts/GenerateDarkTheme.py
+-->
+<NotepadPlus>
+    <LexerStyles>
+        <LexerType name="abaqus">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PROCESSORS" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STARCOMMAND" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="ARGUMENT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="actionscript">
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION" styleID="20" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="ada">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="DELIMITER" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="9" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="10" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="ILLEGAL" styleID="11" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="asm">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CPU INSTRUCTION" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="MATH INSTRUCTION" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="REGISTER" styleID="8" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE OPERAND" styleID="10" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BLOCK" styleID="11" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="12" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="EXT INSTRUCTION" styleID="14" fgColor="569CD6" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="asn1">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIERS" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMERIC OID DEFINITION" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="NON OID NUMBERS" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTES" styleID="7" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="DESCRIPTORS" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TYPES" styleID="9" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="asp">
+            <WordsStyle name="DEFAULT" styleID="81" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="82" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="83" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="WORD" styleID="84" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="85" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="86" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ASPSYMBOL" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCRIPTTYPE" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="autoit">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION" styleID="4" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="MACRO" styleID="6" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="9" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="SENT" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="11" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="EXPAND" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMOBJ" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="avs">
+            <WordsStyle name="DEFAULT" styleID="32" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="WHITE SPACE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT: /* */" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT: [* *]" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="LINE COMMENT: #" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIERS" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING WITH THREE DOUBLE QUOTES" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="FILTER" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PLUGIN" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION" styleID="12" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="CLIP PROPERTIES" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="USER DEFINED" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="baanc">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="6" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRING EOL NC" styleID="9" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTIONS" styleID="10" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTIONS ABRIDGED" styleID="11" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="SUB SECTIONS" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="MAIN SECTIONS" styleID="13" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PREDEFINED VARIABLE" styleID="14" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="PREDEFINED ATTRIBUTES" styleID="15" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="ENUM DOMAINS" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="USER DEFINED" styleID="17" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TABLE DEFINITIONS" styleID="18" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TABLE SQL" styleID="19" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DLL FUNCTIONS" styleID="20" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="DOMAIN DEFINITIONS" styleID="21" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION DEFINITIONS" styleID="22" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="OBJECT DEFINITIONS" styleID="23" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROC DEFINITIONS" styleID="24" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="bash">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="1" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCALAR" styleID="9" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PARAM" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="BACKTICKS" styleID="11" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="HERE DELIM" styleID="12" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="HERE Q" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="batch">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="3" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="HIDE SYMBOL" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="6" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="blitzbasic">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD1" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD3" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD4" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="15" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="16" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="HEXNUMBER" styleID="17" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="BINNUMBER" styleID="18" fgColor="B5CEA8" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="c">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="caml">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TAGNAME" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="BUILTIN FUNC &amp; TYPE" styleID="4" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE" styleID="5" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="LINENUM" styleID="6" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="8" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="9" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="11" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="12" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="13" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="14" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="cmake">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="STRING D" styleID="2" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING L" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING R" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PARAMETER" styleID="6" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="7" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="USER DEFINED" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="WHILEDEF" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="FOREACHDEF" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IFDEF" styleID="11" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="MACRODEF" styleID="12" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="STRING VARIABLE" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="14" fgColor="B5CEA8" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="cobol">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DECLARATION" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="16" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="coffeescript">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREDEFINED CONSTANT" styleID="19" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BLOCK" styleID="22" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="VERBOSE REGEX" styleID="23" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="VERBOSE REGEX COMMENT" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="cpp">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="TASK MARKER" styleID="26" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="cs">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="csound">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTR" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPCODE" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="HEADER STATEMENT" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="USER KEYWORDS" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BLOCK" styleID="9" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PARAMETER" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="A-RATE VARIABLE" styleID="11" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="K-RATE VARIABLE" styleID="12" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="I-RATE VARIABLE" styleID="13" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="GLOBAL VARIABLE" styleID="14" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="END OF LINE WHERE STRING IS NOT CLOSED" styleID="15" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="css">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TAG" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS" styleID="2" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="PSEUDOCLASS" styleID="3" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN_PSEUDOCLASS" styleID="4" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN_IDENTIFIER" styleID="7" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="9" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="ID" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IMPORTANT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE" styleID="12" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="cue">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="EXTENSION" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PARAMETER" styleID="5" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IP" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="d">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD1" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD3" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD4" styleID="20" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD5" styleID="21" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD6" styleID="22" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="10" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="12" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT NESTED" styleID="4" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="16" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="17" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="STRING B" styleID="18" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING R" styleID="19" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="diff">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="HEADER" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="POSITION" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DELETED" styleID="5" fgColor="F14C4C" bgColor="1E1E1E" />
+            <WordsStyle name="ADDED" styleID="6" fgColor="81B88B" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="erlang">
+            <WordsStyle name="DEFAULT STYLE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION COMMENT" styleID="14" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="MODULE COMMENT" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="DOCUMENTATION HELPER IN COMMENT" styleID="16" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="DOCUMENTATION MACRO IN COMMENT" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="2" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="9" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="MACRO" styleID="10" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="MACRO QUOTED" styleID="19" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="RECORD" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECORD QUOTED" styleID="20" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="ATOM" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ATOM QUOTED" styleID="18" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NODE NAME" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NODE NAME QUOTED" styleID="21" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="RESERVED WORDS" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="BUILT-IN FUNCTIONS" styleID="22" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION NAME" styleID="8" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="MODULE NAME" styleID="23" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="MODULE ATTRIBUTES" styleID="24" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="12" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN: ERROR" styleID="31" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="escript">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="LINE COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="DOC COMMENT" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIERS" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BRACES" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS2" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS3" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="forth">
+            <WordsStyle name="WHITESPACE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="ML COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CONTROL" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="DEFWORDS" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PREWORD1" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PREWORD2" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="9" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="10" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="LOCALE" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="fortran">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING2" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION1" styleID="9" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION2" styleID="10" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="11" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR2" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="13" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="CONTINUATION" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="fortran77">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING2" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION1" styleID="9" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION2" styleID="10" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="11" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR2" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="13" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="CONTINUATION" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="freebasic">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD1" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD3" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD4" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="15" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="16" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="HEXNUMBER" styleID="17" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="BINNUMBER" styleID="18" fgColor="B5CEA8" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="go">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="TASK MARKER" styleID="26" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="gui4cli">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="GLOBAL" styleID="5" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="EVENT" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTE" styleID="16" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="CONTROL" styleID="16" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="16" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="haskell">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS" styleID="6" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="MODULE" styleID="7" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="CAPITAL" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATA" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IMPORT" styleID="10" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTANCE" styleID="12" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="13" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTBLOCK" styleID="14" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTBLOCK2" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTBLOCK3" styleID="16" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="html">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="9" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLESTRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SINGLESTRING" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="TAG" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TAGEND" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TAGUNKNOWN" styleID="2" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTE" styleID="3" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTEUNKNOWN" styleID="4" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="CDATA" styleID="17" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE" styleID="19" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="ENTITY" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="SGML_DEFAULT" styleID="21" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SGML_COMMAND" styleID="22" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SGML_PARAM" styleID="23" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="SGML_DOUBLESTRING" styleID="24" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SGML_COMMENT" styleID="29" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="ihex">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECSTART" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECTYPE" styleID="2" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="RECTYPE_UNKNOWN" styleID="3" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="BYTECOUNT" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BYTECOUNT_WRONG" styleID="5" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="NOADDRESS" styleID="6" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="DATAADDRESS" styleID="7" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="STARTADDRESS" styleID="9" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="ADDRESSFIELD_UNKNOWN" styleID="10" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="EXTENDEDADDRESS" styleID="11" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_ODD" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_EVEN" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_UNKNOWN" styleID="14" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_EMPTY" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHECKSUM" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHECKSUM_WRONG" styleID="17" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="GARBAGE" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="ini">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="SECTION" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="ASSIGNMENT" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DEFVAL" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="KEY" styleID="5" fgColor="9CDCFE" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="inno">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PARAMETER" styleID="3" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="SECTION" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR INLINE" styleID="6" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT PASCAL" styleID="7" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD PASCAL" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD USER" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING DOUBLE" styleID="10" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING SINGLE" styleID="11" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="java">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="TASK MARKER" styleID="26" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="javascript">
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="WINDOW INSTRUCTION" styleID="19" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRINGRAW" styleID="20" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="json">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="1" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="2" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRINGEOL" styleID="3" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PROPERTYNAME" styleID="4" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="ESCAPESEQUENCE" styleID="5" fgColor="D7BA7D" bgColor="1E1E1E" />
+            <WordsStyle name="LINECOMMENT" styleID="6" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="BLOCKCOMMENT" styleID="7" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="URI" styleID="9" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMPACTIRI" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="LDKEYWORD" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="13" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="kix">
+            <WordsStyle name="DEFAULT" styleID="31" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="2" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING2" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="VAR" styleID="5" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="MACRO" styleID="6" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION" styleID="8" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="latex">
+            <WordsStyle name="WHITE SPACE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TAG OPENING" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="MATH INLINE" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="4" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="TAG CLOSING" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="MATH BLOCK" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BLOCK" styleID="7" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM SEGMENT" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SHORT COMMAND" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL CHAR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND OPTIONAL ARGUMENT" styleID="11" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="SYNTAX ERROR" styleID="12" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="less">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TAG" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS" styleID="2" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="PSEUDOCLASS" styleID="3" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN_PSEUDOCLASS" styleID="4" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN_IDENTIFIER" styleID="7" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="9" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="ID" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IMPORTANT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE" styleID="12" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="lisp">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION WORD" styleID="3" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION WORD2" styleID="4" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="12" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="lua">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="LITERALSTRING" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="FUNC1" styleID="13" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNC2" styleID="14" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNC3" styleID="15" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="20" fgColor="4FC1FF" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="makefile">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="2" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TARGET" styleID="5" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="IDEOL" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="markdown">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_STRONG1" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_STRONG2" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_EM1" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_EM2" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HEADER1" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HEADER2" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HEADER3" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HEADER4" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HEADER5" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HEADER6" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_PRECHAR" styleID="12" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_ULIST_ITEM" styleID="13" fgColor="6796E6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_OLIST_ITEM" styleID="14" fgColor="6796E6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_OLIST_ITEM" styleID="15" fgColor="6796E6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_STRIKEOUT" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_HRULE" styleID="17" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_LINK" styleID="18" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_CODE" styleID="19" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_CODE2" styleID="20" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SCE_MARKDOWN_CODEBK" styleID="20" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="matlab">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLE QUOTE STRING" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="mmixal">
+            <WordsStyle name="DIVISION OF LEADING WHITESPACE IN LINE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="2" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="OPCODE" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="DIVISION BETWEEN LABEL AND OPCODE" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="VALID OPCODE" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN OPCODE" styleID="6" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="DIVISION BETWEEN OPCODE AND OPERANDS" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="DIVISION OF OPERANDS" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="9" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="REFERENCE (TO A LABEL)" styleID="10" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="CHAR" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="12" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGISTER" styleID="13" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="HEXADECIMAL NUMBER" styleID="14" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT OTHERWISE" styleID="17" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="nfo">
+            <WordsStyle name="DEFAULT" styleID="32" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="nimrod">
+            <WordsStyle name="WHITE SPACE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SINGLE QUOTED STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TRIPLE QUOTES" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="TRIPLE DOUBLE QUOTES" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS NAME DEFINITION" styleID="8" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION OR METHOD NAME DEFINITION" styleID="9" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIERS" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT-BLOCKS" styleID="12" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="END OF LINE WHERE STRING IS NOT CLOSED" styleID="13" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="HIGHLIGHTED IDENTIFIERS" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DECORATORS" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="nix">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BLOCK" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING MULTILINE" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="ESCAPECHAR" styleID="5" fgColor="D7BA7D" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR_STRING" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="9" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEY" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="PATH" styleID="11" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD1" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="13" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD3" styleID="14" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD4" styleID="15" fgColor="569CD6" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="nncrontab">
+            <WordsStyle name="WHITESPACE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="TASK START/END" styleID="2" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="SECTION KEYWORDS" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="MODIFICATORS" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ASTERISK" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="7" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="ENVIRONMENT VARIABLE" styleID="9" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="nsis">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="STRING DOUBLE QUOTE" styleID="2" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING LEFT QUOTE" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING RIGHT QUOTE" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION" styleID="5" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="6" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="7" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="USER DEFINED" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SECTION" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SUBSECTION" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="IF DEFINE" styleID="11" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="MACRO" styleID="12" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="STRING VAR" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="14" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="SECTION GROUP" styleID="15" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PAGE EX" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION DEFINITIONS" styleID="17" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="18" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="objc">
+            <WordsStyle name="DIRECTIVE" styleID="19" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="QUALIFIER" styleID="20" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="oscript">
+            <WordsStyle name="DEFAULT TEXT STYLE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SINGLE-LINE COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="MULTI-LINE COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="#IFDEF DOC AND #ENDIF" styleID="3" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR DIRECTIVE" styleID="4" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING SINGLE QUOTES" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING DOUBLE QUOTES" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CONSTANT LITERAL" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SERVER-GLOBAL VARIABLE (PREFIXED BY $)" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="LANGUAGE NATIVE KEYWORD OR RESERVED WORD" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR; EITHER SYMBOLIC OR LITERAL" styleID="12" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL TO JUMP TO WITH THE GOTO STATEMENT" styleID="13" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE" styleID="14" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION" styleID="15" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="STATIC BUILT-IN OBJECT" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OBJECT PROPERTY" styleID="17" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="OBJECT METHOD" styleID="18" fgColor="DCDCAA" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="pascal">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="4" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR2" styleID="6" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="7" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="HEX NUMBER" styleID="8" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="10" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="12" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ASM" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="perl">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="17" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="SCALAR" styleID="12" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="ARRAY" styleID="13" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="HASH" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL TABLE" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PUNCTUATION" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="POD" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="1" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="LONGQUOTE" styleID="19" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="DATASECTION" styleID="21" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="REGSUBST" styleID="18" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="BACKTICKS" styleID="20" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="php">
+            <WordsStyle name="QUESTION MARK" styleID="18" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="118" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="119" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMPLEX VARIABLE" styleID="104" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="STRING VARIABLE" styleID="126" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SIMPLESTRING" styleID="120" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="WORD" styleID="121" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="122" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="123" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="124" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="125" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="127" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="postscript">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="DSC COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="DSC VALUE" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="Name" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="LITERAL" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IMMEVAL" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PAREN ARRAY" styleID="9" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="PAREN DICT" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="PAREN PROC" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TEXT" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="HEX STRING" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="BASE85 STRING" styleID="14" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="BAD STRING CHAR" styleID="15" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="powershell">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="2" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="5" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="CMDLET" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ALIAS" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT STREAM" styleID="13" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="HERE STRING" styleID="14" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="HERE CHARACTER" styleID="15" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="16" fgColor="608B4E" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="props">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="SECTION" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="ASSIGNMENT" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DEFVAL" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="KEY" styleID="5" fgColor="9CDCFE" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="purebasic">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD1" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD3" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD4" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="CONSTANT" styleID="13" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="LABEL" styleID="15" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="16" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="HEXNUMBER" styleID="17" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="BINNUMBER" styleID="18" fgColor="B5CEA8" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="python">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="BUILTINS" styleID="14" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="TRIPLE" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="TRIPLEDOUBLE" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CLASSNAME" styleID="8" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFNAME" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTBLOCK" styleID="12" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="DECORATOR" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="F STRING" styleID="16" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="F CHARACTER" styleID="17" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="F TRIPLE" styleID="18" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="F TRIPLEDOUBLE" styleID="19" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="r">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="BASE WORD" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING2" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INFIX" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="rc">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="rebol">
+            <WordsStyle name="DEFAULT" styleID="32" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ANY OTHER TEXT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="LINE COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="BLOCK COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREFACE" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTERS" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING WITH QUOTES" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING WITH BRACES" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="8" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="PAIR ( 800X600 )" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TUPLE ( 127.0.0.1 )" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BINARY ( 16#{1A803F59} )" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="MONEY" styleID="12" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="ISSUE { #123-CD-456 }" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TAG { &lt;TITLE HEIGHT=100&gt; }" styleID="14" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="FILE { %/C/WINNT/SOME.DLL }" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="EMAIL { JOE@MAIL.DOM }" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="URL { FTP://THERE.DOM }" styleID="17" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATE { 17-FEB-2004 1/3/99 }" styleID="18" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TIME { 12:30 11:22:59 01:59:59.123 }" styleID="19" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIERS" styleID="20" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD (ALL)" styleID="21" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD (TEST FUNCTIONS)" styleID="22" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD (DATATYPES)" styleID="23" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD 4" styleID="24" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD 5" styleID="25" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD 6" styleID="26" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD 7" styleID="27" fgColor="569CD6" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="registry">
+            <WordsStyle name="DEFAULT STYLE" styleID="32" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE NAME" styleID="2" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="3" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="HEX DIGIT" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE TYPE" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="ADDED KEY" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="REMOVED KEY" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ESCAPED CHARACTERS IN STRINGS" styleID="8" fgColor="D7BA7D" bgColor="1E1E1E" />
+            <WordsStyle name="GUID IN KEY PATH" styleID="9" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="GUID IN STRING" styleID="10" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="PARAMETER" styleID="11" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="ruby">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="1" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="POD" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS NAME" styleID="8" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="DEF NAME" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="12" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="GLOBAL" styleID="13" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="MODULE NAME" styleID="15" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="INSTANCE VAR" styleID="16" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS VAR" styleID="17" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="BACKTICKS" styleID="18" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="DATA SECTION" styleID="19" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING Q" styleID="24" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="rust">
+            <WordsStyle name="DEFAULT" styleID="32" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="WHITESPACE" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BLOCK COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="LINE COMMENT" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="BLOCK DOC COMMENT" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="LINE DOC COMMENT" styleID="4" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 1" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 2" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 3" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 4" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 5" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 6" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORDS 7" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="REGULAR STRING" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="RAW STRING" styleID="14" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="15" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="17" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="LIFETIME" styleID="18" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="MACRO" styleID="19" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="LEXICAL ERROR" styleID="20" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="BYTE STRING" styleID="21" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="RAW BYTE STRING" styleID="22" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="BYTE CHARACTER" styleID="23" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="scheme">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENTLINE" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION WORD" styleID="3" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="FUNCTION WORD2" styleID="4" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="12" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="scss">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TAG" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="CLASS" styleID="2" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="PSEUDOCLASS" styleID="3" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN_PSEUDOCLASS" styleID="4" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="UNKNOWN_IDENTIFIER" styleID="7" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE" styleID="8" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="9" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="ID" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IMPORTANT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE" styleID="12" fgColor="C586C0" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="smalltalk">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="1" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BINARY" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BOOL" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SELF" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SUPER" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NIL" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="GLOBAL" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="RETURN" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KWS END" styleID="13" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="ASSIGN" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="15" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL SELECTOR" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="spice">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIERS" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD3" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATORS (DELIMITERS)" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VALUE" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="8" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="sql">
+            <WordsStyle name="KEYWORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="USER1" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD2" styleID="19" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING2" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="Q OPERATOR" styleID="24" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="srec">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECSTART" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECTYPE" styleID="2" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="RECTYPE_UNKNOWN" styleID="3" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="BYTECOUNT" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BYTECOUNT_WRONG" styleID="5" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="NOADDRESS" styleID="6" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="DATAADDRESS" styleID="7" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="RECCOUNT" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STARTADDRESS" styleID="9" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="ADDRESSFIELD_UNKNOWN" styleID="10" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_ODD" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_EVEN" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_UNKNOWN" styleID="14" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_EMPTY" styleID="15" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHECKSUM" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHECKSUM_WRONG" styleID="17" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="GARBAGE" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="swift">
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="16" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VERBATIM" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="REGEX" styleID="14" fgColor="D16969" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="608B4E" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="tcl">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="MODIFIER" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="EXPAND" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="12" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TYPE WORD" styleID="13" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="SUB BRACE" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SUBSTITUTION" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="WORD IN QUOTE" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="IN QUOTE" styleID="5" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BOX" styleID="17" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="BLOCK COMMENT" styleID="18" fgColor="6A9955" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="tehex">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECSTART" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="RECTYPE" styleID="2" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="RECTYPE_UNKNOWN" styleID="3" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="BYTECOUNT" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BYTECOUNT_WRONG" styleID="5" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="DATAADDRESS" styleID="7" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="STARTADDRESS" styleID="9" fgColor="4FC1FF" bgColor="1E1E1E" />
+            <WordsStyle name="ADDRESSFIELD_UNKNOWN" styleID="10" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_ODD" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATA_EVEN" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHECKSUM" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHECKSUM_WRONG" styleID="17" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="GARBAGE" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="tex">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="GROUP" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SYMBOL" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMAND" styleID="4" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TEXT" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="text">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="txt2tags">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="SPECIAL" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRONG" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="STRONG 2 (NOT USED)" styleID="3" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="EM1 (ITALIC)" styleID="4" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="EM2 (UNDERLINE)" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="H1" styleID="6" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="H2" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="H3" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="H4" styleID="9" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="H5" styleID="10" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="H6" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="PRECHAR (NOT USED)" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ULIST" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="OLIST" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="BLOCKQUOTE" styleID="15" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRIKEOUT" styleID="16" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="HRULE" styleID="17" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="LINK" styleID="18" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CODE" styleID="19" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CODE2" styleID="20" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CODEBLOCK" styleID="21" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="22" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="OPTION" styleID="23" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROC" styleID="24" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="POSTPROC" styleID="25" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="vb">
+            <WordsStyle name="DEFAULT" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="2" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="WORD" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DATE" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="verilog">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="11" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TAGNAME" styleID="2" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="KEYWORD" styleID="7" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE BANG" styleID="3" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="USER" styleID="19" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="vhdl">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LIne" styleID="2" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE BANG" styleID="15" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="3" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="4" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION" styleID="8" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="STD OPERATOR" styleID="9" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTE" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="STD FUNCTION" styleID="11" fgColor="DCDCAA" bgColor="1E1E1E" />
+            <WordsStyle name="STD PACKAGE" styleID="12" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="STD TYPE" styleID="13" fgColor="4EC9B0" bgColor="1E1E1E" />
+            <WordsStyle name="USER DEFINE" styleID="14" fgColor="D4D4D4" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="visualprolog">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="MAJOR" styleID="1" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="MINOR" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DIRECTIVE" styleID="3" fgColor="C586C0" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT BLOCK" styleID="4" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT LINE" styleID="5" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT KEY" styleID="6" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT KEY ERROR" styleID="7" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="8" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="VARIABLE" styleID="9" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="ANONYMOUS" styleID="10" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="11" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="OPERATOR" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER" styleID="13" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER TOO MANY" styleID="14" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="CHARACTER ESCAPE ERROR" styleID="15" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="STRING" styleID="16" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING ESCAPE" styleID="17" fgColor="D7BA7D" bgColor="1E1E1E" />
+            <WordsStyle name="STRING ESCAPE ERROR" styleID="18" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="STRING EOL OPEN" styleID="19" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING VERBATIM" styleID="20" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING VERBATIM SPECIAL" styleID="21" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="STRING VERBATIM EOL" styleID="22" fgColor="CE9178" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="xml">
+            <WordsStyle name="XMLSTART" styleID="12" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="XMLEND" styleID="13" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="9" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="5" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="DOUBLESTRING" styleID="6" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="SINGLESTRING" styleID="7" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="TAG" styleID="1" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TAGEND" styleID="11" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="TAGUNKNOWN" styleID="2" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTE" styleID="3" fgColor="9CDCFE" bgColor="1E1E1E" />
+            <WordsStyle name="ATTRIBUTEUNKNOWN" styleID="4" fgColor="F44747" bgColor="1E1E1E" />
+            <WordsStyle name="SGMLDEFAULT" styleID="21" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="CDATA" styleID="17" fgColor="CE9178" bgColor="1E1E1E" />
+            <WordsStyle name="ENTITY" styleID="10" fgColor="9CDCFE" bgColor="1E1E1E" />
+        </LexerType>
+        <LexerType name="yaml">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="IDENTIFIER" styleID="2" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="6A9955" bgColor="1E1E1E" />
+            <WordsStyle name="INSTRUCTION WORD" styleID="3" fgColor="569CD6" bgColor="1E1E1E" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="B5CEA8" bgColor="1E1E1E" />
+            <WordsStyle name="REFERENCE" styleID="5" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="DOCUMENT" styleID="6" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="TEXT" styleID="7" fgColor="D4D4D4" bgColor="1E1E1E" />
+            <WordsStyle name="ERROR" styleID="8" fgColor="F44747" bgColor="1E1E1E" />
+        </LexerType>
+    </LexerStyles>
+    <GlobalStyles>
+        <WidgetStyle name="Default Style" styleID="32" fgColor="D4D4D4" bgColor="1E1E1E" />
+        <WidgetStyle name="Line number margin" styleID="33" fgColor="858585" bgColor="1E1E1E" />
+        <WidgetStyle name="Brace highlight style" styleID="34" fgColor="FFD700" bgColor="1E1E1E" />
+        <WidgetStyle name="Bad brace colour" styleID="35" fgColor="F44747" bgColor="1E1E1E" />
+        <WidgetStyle name="Indent guideline style" styleID="37" fgColor="404040" bgColor="1E1E1E" />
+        <WidgetStyle name="Current line background colour" styleID="0" bgColor="2A2D2E" />
+        <WidgetStyle name="Selected text colour" styleID="0" bgColor="264F78" />
+        <WidgetStyle name="Caret colour" styleID="2069" fgColor="AEAFAD" />
+        <WidgetStyle name="Edge colour" styleID="0" fgColor="3C3C3C" />
+        <WidgetStyle name="White space symbol" styleID="0" fgColor="404040" />
+        <WidgetStyle name="Fold" styleID="0" fgColor="808080" bgColor="1E1E1E" />
+        <WidgetStyle name="Fold active" styleID="0" fgColor="D4D4D4" />
+        <WidgetStyle name="Fold margin" styleID="0" fgColor="1E1E1E" bgColor="1E1E1E" />
+    </GlobalStyles>
+</NotepadPlus>

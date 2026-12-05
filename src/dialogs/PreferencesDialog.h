@@ -42,6 +42,9 @@ public:
 
     void showApplicationRestartRequired() const;
 
+protected:
+    void showEvent(QShowEvent *event) override;
+
 private:
     Ui::PreferencesDialog *ui;
     ApplicationSettings *settings;
@@ -53,6 +56,7 @@ private:
     void MapSettingToGroupBox(QGroupBox *groupBox, Func1 getter, Func2 setter, Func3 notifier) const;
 
     void populateTranslationComboBox();
+    void populateEditorThemeComboBox();
 };
 
 #endif // PREFERENCESDIALOG_H

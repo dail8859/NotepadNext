@@ -157,6 +157,21 @@ bool NotepadNextApplication::init()
     luaState->executeFile(":/scripts/init.lua");
     LuaExtension::Instance().Initialise(luaState->L, Q_NULLPTR);
 
+    // A new theme resets the styles of the editors, so the language styles need applied again
+    connect(editorManager, &EditorManager::themeChanged, this, [this]() {
+        for (auto &editor : editorManager->getEditors()) {
+            if (editor->languageName.isEmpty()) {
+                continue;
+            }
+
+            LuaExtension::Instance().setEditor(editor);
+            getLuaState()->setVariable("languageName", editor->languageName);
+            getLuaState()->execute("SetLanguageStyles(languageName)");
+
+            applyLanguageThemeStyles(editor);
+        }
+    });
+
     createNewWindow();
     connect(editorManager, &EditorManager::editorCreated, window, &MainWindow::addEditor);
 
@@ -300,6 +315,15 @@ void NotepadNextApplication::setEditorLanguage(ScintillaNext *editor, const QStr
     getLuaState()->setVariable("skip_tabwidth", skipTabWidth);
 
     getLuaState()->execute("SetLanguage(languageName)");
+
+    applyLanguageThemeStyles(editor);
+}
+
+// The Lua variable "languageName" needs to already be set to the editor's language
+void NotepadNextApplication::applyLanguageThemeStyles(ScintillaNext *editor) const
+{
+    const QStringList themeKeys = getLuaState()->executeAndReturn<QStringList>("return GetLanguageThemeKeys(languageName)");
+    editorManager->applyThemeToLanguageStyles(editor, themeKeys);
 }
 
 QStringList NotepadNextApplication::getLanguageKeywords(const QString &languageName) const

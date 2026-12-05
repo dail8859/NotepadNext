@@ -22,6 +22,9 @@
 
 #include <QObject>
 #include <QPointer>
+#include <QStringList>
+
+#include "Theme.h"
 
 
 class ApplicationSettings;
@@ -41,18 +44,35 @@ public:
 
     void manageEditor(ScintillaNext *editor);
 
+    QList<QPointer<ScintillaNext>> getEditors();
+
+    // The default theme is always first
+    QStringList availableThemes() const;
+
+    QString userThemesDirectory() const;
+
+    // Needs called any time the language styles have been (re)applied
+    void applyThemeToLanguageStyles(ScintillaNext *editor, const QStringList &lexerNames) const;
+
 signals:
     void editorCreated(ScintillaNext *editor);
     void editorClosed(ScintillaNext *editor);
 
+    // The language styles of each editor need reapplied after this since they get reset
+    void themeChanged();
+
 private:
     void setupEditor(ScintillaNext *editor);
     void purgeOldEditorPointers();
-    QList<QPointer<ScintillaNext>> getEditors();
     int detectEOLMode(ScintillaNext *editor) const;
+
+    QHash<QString, QString> themeFiles() const;
+    void loadTheme(const QString &themeName);
+    void applyEditorColors(ScintillaNext *editor) const;
 
     QList<QPointer<ScintillaNext>> editors;
     ApplicationSettings *settings;
+    Theme theme;
 };
 
 #endif // EDITORMANAGER_H
