@@ -81,6 +81,7 @@ private slots:
 
 private:
     void openFiles(const QStringList &files);
+    void applyLanguageThemeStyles(ScintillaNext *editor) const;
 
     void loadSettings();
 

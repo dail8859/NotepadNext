@@ -17,6 +17,8 @@
  */
 
 #include <QApplication>
+#include <QDir>
+#include <QFileInfo>
 
 #include "ApplicationSettings.h"
 
@@ -46,6 +48,18 @@ const int MARK_HIDELINESUNDERLINE = 21;
 EditorManager::EditorManager(ApplicationSettings *settings, QObject *parent)
     : QObject(parent), settings(settings)
 {
+    loadTheme(settings->editorTheme());
+
+    connect(settings, &ApplicationSettings::editorThemeChanged, this, [=, this](QString themeName) {
+        loadTheme(themeName);
+
+        for (auto &editor : getEditors()) {
+            applyEditorColors(editor);
+        }
+
+        emit themeChanged();
+    });
+
     connect(this, &EditorManager::editorCreated, this, [=, this](ScintillaNext *editor) {
         connect(editor, &ScintillaNext::closed, this, [=, this]() {
             emit editorClosed(editor);
@@ -257,11 +271,6 @@ void EditorManager::setupEditor(ScintillaNext *editor)
 #endif
 
     editor->setFoldMarkers(QStringLiteral("box"));
-    for (int i = SC_MARKNUM_FOLDEREND; i <= SC_MARKNUM_FOLDEROPEN; ++i) {
-        editor->markerSetFore(i, 0xF3F3F3);
-        editor->markerSetBack(i, 0x808080);
-        editor->markerSetBackSelected(i, 0x0000FF);
-    }
 
     editor->setScaleTechnique(SCALE_TECHNIQUE_PIXEL_ALIGNED);
 
@@ -300,31 +309,7 @@ void EditorManager::setupEditor(ScintillaNext *editor)
     editor->setCaretLineVisibleAlways(true);
     editor->setCaretWidth(2);
 
-    editor->setEdgeColour(0x80FFFF);
-
-    // https://www.scintilla.org/ScintillaDoc.html#ElementColours
-    // SC_ELEMENT_SELECTION_TEXT
-    // SC_ELEMENT_SELECTION_BACK
-    // SC_ELEMENT_SELECTION_ADDITIONAL_TEXT
-    // SC_ELEMENT_SELECTION_ADDITIONAL_BACK
-    // SC_ELEMENT_SELECTION_SECONDARY_TEXT
-    // SC_ELEMENT_SELECTION_SECONDARY_BACK
-    // SC_ELEMENT_SELECTION_INACTIVE_TEXT
-    editor->setElementColour(SC_ELEMENT_SELECTION_INACTIVE_BACK, 0xFFE0E0E0);
-    // SC_ELEMENT_CARET
-    // SC_ELEMENT_CARET_ADDITIONAL
-    editor->setElementColour(SC_ELEMENT_CARET_LINE_BACK, 0xFFFFE8E8);
-    editor->setElementColour(SC_ELEMENT_WHITE_SPACE, 0xFFD0D0D0);
-    // SC_ELEMENT_WHITE_SPACE_BACK
-    // SC_ELEMENT_HOT_SPOT_ACTIVE
-    // SC_ELEMENT_HOT_SPOT_ACTIVE_BACK
-    editor->setElementColour(SC_ELEMENT_FOLD_LINE, 0xFFA0A0A0);
-    // SC_ELEMENT_HIDDEN_LINE
-
     editor->setWhitespaceSize(2);
-
-    editor->setFoldMarginColour(true, 0xFFFFFF);
-    editor->setFoldMarginHiColour(true, 0xE9E9E9);
 
     editor->setAutomaticFold(SC_AUTOMATICFOLD_SHOW | SC_AUTOMATICFOLD_CLICK | SC_AUTOMATICFOLD_CHANGE);
     editor->markerEnableHighlight(true);
@@ -332,28 +317,7 @@ void EditorManager::setupEditor(ScintillaNext *editor)
     editor->setCharsDefault();
     editor->setWordChars(editor->wordChars() + settings->additionalWordChars().toLatin1());
 
-    editor->styleSetFore(STYLE_DEFAULT, 0x000000);
-    editor->styleSetBack(STYLE_DEFAULT, 0xFFFFFF);
-    editor->styleSetSize(STYLE_DEFAULT, settings->fontSize());
-    editor->styleSetFont(STYLE_DEFAULT, settings->fontName().toUtf8().data());
-    editor->styleClearAll();
-
-    editor->styleSetFore(STYLE_LINENUMBER, 0x808080);
-    editor->styleSetBack(STYLE_LINENUMBER, 0xE4E4E4);
-    editor->styleSetBold(STYLE_LINENUMBER, false);
-
-    editor->styleSetFore(STYLE_BRACELIGHT, 0x0000FF);
-    editor->styleSetBack(STYLE_BRACELIGHT, 0xFFFFFF);
-
-    editor->styleSetFore(STYLE_BRACEBAD, 0x000080);
-    editor->styleSetBack(STYLE_BRACEBAD, 0xFFFFFF);
-
-    editor->styleSetFore(STYLE_INDENTGUIDE, 0xC0C0C0);
-    editor->styleSetBack(STYLE_INDENTGUIDE, 0xFFFFFF);
-
-    // STYLE_CONTROLCHAR
-    // STYLE_CALLTIP
-    // STYLE_FOLDDISPLAYTEXT
+    applyEditorColors(editor);
 
     editor->setViewWS(settings->showWhitespace() ? SCWS_VISIBLEALWAYS : SCWS_INVISIBLE);
     editor->setViewEOL(settings->showEndOfLine());
@@ -475,5 +439,196 @@ int EditorManager::detectEOLMode(ScintillaNext *editor) const
     }
     else {
         return -1;
+    }
+}
+
+QHash<QString, QString> EditorManager::themeFiles() const
+{
+    QHash<QString, QString> files;
+
+    // User themes are loaded last so they can replace a built-in theme with the same name
+    const QStringList directories = {QStringLiteral(":/themes"), userThemesDirectory()};
+
+    for (const QString &directory : directories) {
+        const QFileInfoList fileInfos = QDir(directory).entryInfoList({QStringLiteral("*.xml")}, QDir::Files);
+
+        for (const QFileInfo &fileInfo : fileInfos) {
+            files.insert(fileInfo.completeBaseName(), fileInfo.absoluteFilePath());
+        }
+    }
+
+    // Default is built in and can't be replaced
+    files.remove(Theme::defaultThemeName());
+
+    return files;
+}
+
+QStringList EditorManager::availableThemes() const
+{
+    QStringList names = themeFiles().keys();
+    names.sort(Qt::CaseInsensitive);
+    names.prepend(Theme::defaultThemeName());
+
+    return names;
+}
+
+QString EditorManager::userThemesDirectory() const
+{
+    // Keep themes next to the settings file so this also works for portable installs
+    return QFileInfo(settings->fileName()).absoluteDir().filePath(QStringLiteral("themes"));
+}
+
+void EditorManager::loadTheme(const QString &themeName)
+{
+    qInfo("Loading theme: \"%s\"", qUtf8Printable(themeName));
+
+    theme = Theme();
+
+    if (themeName == Theme::defaultThemeName()) {
+        return;
+    }
+
+    const QString filePath = themeFiles().value(themeName);
+
+    if (filePath.isEmpty()) {
+        qWarning("Theme \"%s\" not found, using the default theme", qUtf8Printable(themeName));
+    }
+    else if (!theme.loadFromFile(filePath)) {
+        theme = Theme();
+    }
+}
+
+// Sets all the colours that aren't part of a language. Anything the theme doesn't specify uses the built-in colours
+void EditorManager::applyEditorColors(ScintillaNext *editor) const
+{
+    // Fall back to the built-in colour if the theme doesn't have one
+    auto themeFore = [this](const QString &name, int fallback) {
+        const std::optional<ThemeStyle> style = theme.globalStyle(name);
+        return (style && style->fore) ? *style->fore : fallback;
+    };
+    auto themeBack = [this](const QString &name, int fallback) {
+        const std::optional<ThemeStyle> style = theme.globalStyle(name);
+        return (style && style->back) ? *style->back : fallback;
+    };
+    auto setStyleColours = [&](int style, const QString &name, int fore, int back) {
+        editor->styleSetFore(style, themeFore(name, fore));
+        editor->styleSetBack(style, themeBack(name, back));
+    };
+
+    // -1 means use Scintilla's own colour
+    auto setElementColour = [&](int element, int colour) {
+        if (colour == -1) {
+            editor->resetElementColour(element);
+        }
+        else {
+            editor->setElementColour(element, static_cast<sptr_t>(0xFF000000u | static_cast<unsigned int>(colour)));
+        }
+    };
+
+    setStyleColours(STYLE_DEFAULT, QStringLiteral("Default Style"), 0x000000, 0xFFFFFF);
+    editor->styleSetSize(STYLE_DEFAULT, settings->fontSize());
+    editor->styleSetFont(STYLE_DEFAULT, settings->fontName().toUtf8().data());
+    editor->styleClearAll();
+
+    const int defaultBack = editor->styleBack(STYLE_DEFAULT);
+
+    setStyleColours(STYLE_LINENUMBER, QStringLiteral("Line number margin"), 0x808080, 0xE4E4E4);
+    editor->styleSetBold(STYLE_LINENUMBER, false);
+
+    setStyleColours(STYLE_BRACELIGHT, QStringLiteral("Brace highlight style"), 0x0000FF, defaultBack);
+    setStyleColours(STYLE_BRACEBAD, QStringLiteral("Bad brace colour"), 0x000080, defaultBack);
+    setStyleColours(STYLE_INDENTGUIDE, QStringLiteral("Indent guideline style"), 0xC0C0C0, defaultBack);
+
+    // STYLE_CONTROLCHAR
+    // STYLE_CALLTIP
+    // STYLE_FOLDDISPLAYTEXT
+
+    editor->setEdgeColour(themeFore(QStringLiteral("Edge colour"), 0x80FFFF));
+
+    // https://www.scintilla.org/ScintillaDoc.html#ElementColours
+    // SC_ELEMENT_SELECTION_TEXT
+    // SC_ELEMENT_SELECTION_ADDITIONAL_TEXT
+    // SC_ELEMENT_SELECTION_ADDITIONAL_BACK
+    // SC_ELEMENT_SELECTION_SECONDARY_TEXT
+    // SC_ELEMENT_SELECTION_SECONDARY_BACK
+    // SC_ELEMENT_SELECTION_INACTIVE_TEXT
+    setElementColour(SC_ELEMENT_SELECTION_BACK, themeBack(QStringLiteral("Selected text colour"), -1));
+    setElementColour(SC_ELEMENT_SELECTION_INACTIVE_BACK, themeBack(QStringLiteral("Selected text colour"), 0xE0E0E0));
+    setElementColour(SC_ELEMENT_CARET, themeFore(QStringLiteral("Caret colour"), -1));
+    // SC_ELEMENT_CARET_ADDITIONAL
+    setElementColour(SC_ELEMENT_CARET_LINE_BACK, themeBack(QStringLiteral("Current line background colour"), 0xFFE8E8));
+    setElementColour(SC_ELEMENT_WHITE_SPACE, themeFore(QStringLiteral("White space symbol"), 0xD0D0D0));
+    // SC_ELEMENT_WHITE_SPACE_BACK
+    // SC_ELEMENT_HOT_SPOT_ACTIVE
+    // SC_ELEMENT_HOT_SPOT_ACTIVE_BACK
+    setElementColour(SC_ELEMENT_FOLD_LINE, 0xA0A0A0);
+    // SC_ELEMENT_HIDDEN_LINE
+
+    // NOTE: Notepad++ swaps the foreground and background colours of the "Fold" style
+    // so do the same thing here to stay compatible with its themes
+    const int foldMarkerFore = themeBack(QStringLiteral("Fold"), 0xF3F3F3);
+    const int foldMarkerBack = themeFore(QStringLiteral("Fold"), 0x808080);
+    const int foldMarkerActive = themeFore(QStringLiteral("Fold active"), 0x0000FF);
+    for (int i = SC_MARKNUM_FOLDEREND; i <= SC_MARKNUM_FOLDEROPEN; ++i) {
+        editor->markerSetFore(i, foldMarkerFore);
+        editor->markerSetBack(i, foldMarkerBack);
+        editor->markerSetBackSelected(i, foldMarkerActive);
+    }
+
+    editor->setFoldMarginColour(true, themeFore(QStringLiteral("Fold margin"), 0xFFFFFF));
+    editor->setFoldMarginHiColour(true, themeBack(QStringLiteral("Fold margin"), 0xE9E9E9));
+}
+
+void EditorManager::applyThemeToLanguageStyles(ScintillaNext *editor, const QStringList &lexerNames) const
+{
+    if (theme.isEmpty()) {
+        return;
+    }
+
+    // The language definitions are made for a light background. Any style still using plain
+    // black or white gets the theme's default colours so unknown languages stay readable
+    const int defaultFore = editor->styleFore(STYLE_DEFAULT);
+    const int defaultBack = editor->styleBack(STYLE_DEFAULT);
+
+    for (int i = 0; i <= STYLE_MAX; ++i) {
+        // Skip the predefined styles, they are handled by applyEditorColors()
+        if (i >= STYLE_DEFAULT && i <= STYLE_LASTPREDEFINED) {
+            continue;
+        }
+
+        if (editor->styleBack(i) == 0xFFFFFF) {
+            editor->styleSetBack(i, defaultBack);
+        }
+
+        if (editor->styleFore(i) == 0x000000) {
+            editor->styleSetFore(i, defaultFore);
+        }
+    }
+
+    for (const QString &lexerName : lexerNames) {
+        const QHash<int, ThemeStyle> styles = theme.stylesForLexer(lexerName);
+
+        for (auto it = styles.constBegin(); it != styles.constEnd(); ++it) {
+            const int styleId = it.key();
+            const ThemeStyle &style = it.value();
+
+            if (styleId < 0 || styleId > STYLE_MAX || (styleId >= STYLE_DEFAULT && styleId <= STYLE_LASTPREDEFINED)) {
+                continue;
+            }
+
+            if (style.fore) {
+                editor->styleSetFore(styleId, *style.fore);
+            }
+
+            if (style.back) {
+                editor->styleSetBack(styleId, *style.back);
+            }
+
+            if (style.fontStyle) {
+                editor->styleSetBold(styleId, *style.fontStyle & 1);
+                editor->styleSetItalic(styleId, *style.fontStyle & 2);
+                editor->styleSetUnderline(styleId, *style.fontStyle & 4);
+            }
+        }
     }
 }

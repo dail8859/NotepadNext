@@ -19,11 +19,15 @@
 
 #include "PreferencesDialog.h"
 #include "NotepadNextApplication.h"
+#include "EditorManager.h"
 #include "TranslationManager.h"
 #include "ui_PreferencesDialog.h"
 #include "ScintillaNext.h"
 
 #include <QButtonGroup>
+#include <QDesktopServices>
+#include <QSignalBlocker>
+#include <QUrl>
 #include <QFileDialog>
 #include <QMessageBox>
 
@@ -66,6 +70,18 @@ PreferencesDialog::PreferencesDialog(ApplicationSettings *settings, QWidget *par
     connect(ui->comboBoxTranslation, QOverload<int>::of(&QComboBox::currentIndexChanged), this, [=, this](int index) {
         settings->setTranslation(ui->comboBoxTranslation->itemData(index).toString());
         showApplicationRestartRequired();
+    });
+
+    // The theme list gets filled in every time the dialog is shown, see showEvent()
+    connect(ui->comboBoxEditorTheme, &QComboBox::currentTextChanged, settings, &ApplicationSettings::setEditorTheme);
+    connect(settings, &ApplicationSettings::editorThemeChanged, ui->comboBoxEditorTheme, &QComboBox::setCurrentText);
+
+    connect(ui->buttonOpenThemesFolder, &QPushButton::clicked, this, [=, this]() {
+        NotepadNextApplication *app = qobject_cast<NotepadNextApplication *>(qApp);
+        const QString directory = app->getEditorManager()->userThemesDirectory();
+
+        QDir().mkpath(directory);
+        QDesktopServices::openUrl(QUrl::fromLocalFile(directory));
     });
 
     MapSettingToCheckBox(ui->checkBoxExitOnLastTabClosed, &ApplicationSettings::exitOnLastTabClosed, &ApplicationSettings::setExitOnLastTabClosed, &ApplicationSettings::exitOnLastTabClosedChanged);
@@ -158,6 +174,14 @@ PreferencesDialog::~PreferencesDialog()
     delete ui;
 }
 
+void PreferencesDialog::showEvent(QShowEvent *event)
+{
+    // Themes could have been added or removed since the dialog was last shown
+    populateEditorThemeComboBox();
+
+    QDialog::showEvent(event);
+}
+
 void PreferencesDialog::showApplicationRestartRequired() const
 {
     ui->labelAppRestartIcon->show();
@@ -206,4 +230,20 @@ void PreferencesDialog::populateTranslationComboBox()
     if (index != -1) {
         ui->comboBoxTranslation->setCurrentIndex(index);
     }
+}
+
+void PreferencesDialog::populateEditorThemeComboBox()
+{
+    NotepadNextApplication *app = qobject_cast<NotepadNextApplication *>(qApp);
+
+    // Don't change the setting while the items are being changed
+    const QSignalBlocker blocker(ui->comboBoxEditorTheme);
+
+    ui->comboBoxEditorTheme->clear();
+    ui->comboBoxEditorTheme->addItems(app->getEditorManager()->availableThemes());
+    ui->comboBoxEditorTheme->setToolTip(tr("Additional themes can be placed in: %1").arg(QDir::toNativeSeparators(app->getEditorManager()->userThemesDirectory())));
+
+    // Select the current one, or fall back to the default theme if it's gone
+    int index = ui->comboBoxEditorTheme->findText(settings->editorTheme());
+    ui->comboBoxEditorTheme->setCurrentIndex(index == -1 ? 0 : index);
 }

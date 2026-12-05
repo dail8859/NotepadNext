@@ -76,6 +76,39 @@ function SetStyle(L)
     end
 end
 
+function SetLanguageStyles(languageName)
+    local L = languages[languageName]
+
+    SetStyle(L)
+
+    if L.additionalLanguages then
+        for _, language in pairs(L.additionalLanguages) do
+            SetStyle(languages[language])
+        end
+    end
+end
+
+-- Returns the names used to look up the styles of the language in a theme
+function GetLanguageThemeKeys(languageName)
+    local L = languages[languageName]
+    local keys = {}
+
+    if L.themeKey then
+        keys[#keys + 1] = L.themeKey
+    end
+
+    if L.additionalLanguages then
+        for _, language in pairs(L.additionalLanguages) do
+            local additional = languages[language]
+            if additional and additional.themeKey then
+                keys[#keys + 1] = additional.themeKey
+            end
+        end
+    end
+
+    return keys
+end
+
 function SetLanguage(languageName)
     local L = languages[languageName]
 
@@ -89,13 +122,7 @@ function SetLanguage(languageName)
 
     editor.MarginWidthN[2] = L.disableFoldMargin and 0 or 16
 
-    SetStyle(L)
-
-    if L.additionalLanguages then
-        for _, language in pairs(L.additionalLanguages) do
-            SetStyle(languages[language])
-        end
-    end
+    SetLanguageStyles(languageName)
 
 
     editor.Property["fold"] = "1"
@@ -229,3 +256,11 @@ languages["Visual Prolog"] = require("visualprolog")
 languages["XML"] = require("xml")
 languages["YAML"] = require("yaml")
 languages["Abaqus"] = require("abaqus")
+
+-- Remember which module each language was loaded from. The module names match the lexer
+-- names Notepad++ themes use (e.g. "cpp", "python") so they're used to find a language's styles
+for moduleName, L in pairs(package.loaded) do
+    if type(L) == "table" and L.styles then
+        L.themeKey = moduleName
+    end
+end
