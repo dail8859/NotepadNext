@@ -171,6 +171,9 @@ private:
         });
     }
     void applyStyleSheet();
+#ifdef Q_OS_MAC
+    void applyMacOsConventions();
+#endif
     void applyCustomShortcuts();
     void initUpdateCheck();
     ScintillaNext *getInitialEditor();
