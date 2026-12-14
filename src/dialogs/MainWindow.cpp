@@ -152,6 +152,19 @@ MainWindow::MainWindow(NotepadNextApplication *app) :
     ui->actionExit->setShortcut(QKeySequence::Quit);
 #endif
 
+#ifdef Q_OS_MAC
+    // Qt maps Qt::ControlModifier to Command on macOS, so the Ctrl+Tab and
+    // Ctrl+Shift+Tab from the .ui end up as Command+Tab and Shift+Command+Tab,
+    // which the system reserves for the application switcher. The application
+    // never sees them, which is what #1164 reports.
+    //
+    // Qt::MetaModifier is the physical Control key on macOS, so these become
+    // Control+Tab and Control+Shift+Tab, the combination Safari, Chrome and
+    // Visual Studio Code use for the same thing.
+    ui->actionNextTab->setShortcut(QKeySequence(Qt::MetaModifier | Qt::Key_Tab));
+    ui->actionPreviousTab->setShortcut(QKeySequence(Qt::MetaModifier | Qt::ShiftModifier | Qt::Key_Tab));
+#endif
+
     connect(ui->actionOpenFolderasWorkspace, &QAction::triggered, this, &MainWindow::openFolderAsWorkspaceDialog);
 
     connect(ui->actionCloseAllExceptActive, &QAction::triggered, this, &MainWindow::closeAllExceptActive);
