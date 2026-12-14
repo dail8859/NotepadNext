@@ -42,6 +42,8 @@
 #include <QProcess>
 #include <QScreen>
 #include <QFontDatabase>
+#include <QMenu>
+#include <QMenuBar>
 
 #ifdef Q_OS_WIN
 #include <QSimpleUpdater.h>
@@ -1023,6 +1025,10 @@ MainWindow::MainWindow(NotepadNextApplication *app) :
 
     restoreSettings();
 
+#ifdef Q_OS_MAC
+    applyMacOsConventions();
+#endif
+
     initUpdateCheck();
 }
 
@@ -1030,6 +1036,43 @@ MainWindow::~MainWindow()
 {
     delete ui;
 }
+
+#ifdef Q_OS_MAC
+// macOS has a few keyboard and menu conventions that users expect from every
+// application, and #1059 reports that this one does not follow them. #1051 is
+// the same thing seen from the other side: Qt moves the settings entry into the
+// application menu on macOS, so the user cannot find it where they expect.
+void MainWindow::applyMacOsConventions()
+{
+    // Command+T opens a new tab. Command+N stays as it is.
+    ui->actionNew->setShortcuts({QKeySequence::New, QKeySequence(Qt::ControlModifier | Qt::Key_T)});
+
+    // Command+, is the standard shortcut for the settings dialog.
+    ui->actionPreferences->setShortcut(QKeySequence(Qt::ControlModifier | Qt::Key_Comma));
+
+    // Command+M has to minimize the window, so move Search and Bookmark aside.
+    if (ui->actionSearchAndBookmark->shortcut() == QKeySequence(Qt::ControlModifier | Qt::Key_M)) {
+        ui->actionSearchAndBookmark->setShortcut(QKeySequence(Qt::ControlModifier | Qt::AltModifier | Qt::Key_M));
+    }
+
+    // Every macOS application has a Window menu, placed before Help.
+    QMenu *windowMenu = new QMenu(tr("Window"), this);
+
+    windowMenu->addAction(tr("Minimize"), QKeySequence(Qt::ControlModifier | Qt::Key_M),
+                          this, &QWidget::showMinimized);
+    windowMenu->addAction(tr("Zoom"), this, [this]() {
+        if (isMaximized()) {
+            showNormal();
+        }
+        else {
+            showMaximized();
+        }
+    });
+
+    ui->menuBar->insertMenu(ui->menuHelp->menuAction(), windowMenu);
+
+}
+#endif
 
 void MainWindow::applyCustomShortcuts()
 {
