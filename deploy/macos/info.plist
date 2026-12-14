@@ -11,11 +11,13 @@
 	<key>CFBundleIdentifier</key>
 	<string>io.github.dail8859.NotepadNext</string>
 	<key>CFBundleShortVersionString</key>
-	<string>${QMAKE_FULL_VERSION}</string>
+	<string>${PROJECT_VERSION}</string>
+	<key>CFBundleVersion</key>
+	<string>${PROJECT_VERSION}</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>LSMinimumSystemVersion</key>
-	<string>${MACOSX_DEPLOYMENT_TARGET}</string>
+	<string>${CMAKE_OSX_DEPLOYMENT_TARGET}</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 	<key>NSSupportsAutomaticGraphicsSwitching</key>

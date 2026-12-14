@@ -37,9 +37,13 @@ add_custom_target(install_local
 
 find_program(MACDEPLOYQT_EXECUTABLE macdeployqt REQUIRED)
 
+# macdeployqt rewrites the binaries it copies, which invalidates the ad-hoc
+# signature the linker puts on them. An ad-hoc re-sign (-codesign=-) costs
+# nothing and needs no Apple account, and keeps the bundle loadable.
 add_custom_target(dmg
     COMMAND ${MACDEPLOYQT_EXECUTABLE}
         ${INSTALL_DIR}/NotepadNext.app
+        -codesign=-
         -dmg
     COMMAND ${CMAKE_COMMAND} -E rename
         ${INSTALL_DIR}/NotepadNext.dmg
