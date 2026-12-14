@@ -22,6 +22,8 @@
 
 #include <QObject>
 
+class QAbstractButton;
+
 #include "DockManager.h"
 #include "ScintillaNext.h"
 
@@ -48,6 +50,17 @@ public:
 
     void splitToRight(ScintillaNext *editor);
     void splitToBottom(ScintillaNext *editor);
+
+#ifdef Q_OS_MAC
+protected:
+    bool eventFilter(QObject *watched, QEvent *event) override;
+
+private:
+    void useDrawnCloseButton(ads::CDockWidgetTab *tab);
+    void paintCloseButton(QAbstractButton *button, bool hovered);
+
+public:
+#endif
 
 public slots:
     void addEditor(ScintillaNext *editor);

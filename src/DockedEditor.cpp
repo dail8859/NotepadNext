@@ -28,6 +28,8 @@
 #include "ScintillaNext.h"
 
 #include <QUuid>
+#include <QAbstractButton>
+#include <QPainter>
 
 
 class DockedEditorComponentsFactory : public ads::CDockComponentsFactory
@@ -150,6 +152,69 @@ ads::CDockAreaWidget *DockedEditor::currentDockArea() const
     return dockManager->focusedDockWidget() ? dockManager->focusedDockWidget()->dockAreaWidget() : latestDockArea;
 }
 
+#ifdef Q_OS_MAC
+// The standard macOS close icon (SP_TitleBarCloseButton) is not a bare cross: it
+// draws its own rounded background, which leaves the tab with a grey box sitting
+// in it and turns the hover rule in the style sheet into a solid red block. A
+// plain cross is drawn instead, in the text color of the tab so it follows the
+// palette, and in red while the pointer is over it.
+static QIcon drawnCrossIcon(const QColor &color, int side, qreal dpr)
+{
+    QPixmap pixmap(QSize(side, side) * dpr);
+    pixmap.setDevicePixelRatio(dpr);
+    pixmap.fill(Qt::transparent);
+
+    QPainter painter(&pixmap);
+    painter.setRenderHint(QPainter::Antialiasing);
+
+    QPen pen(color, side * 0.09);
+    pen.setCapStyle(Qt::RoundCap);
+    painter.setPen(pen);
+
+    const qreal margin = side * 0.28;
+    painter.drawLine(QPointF(margin, margin), QPointF(side - margin, side - margin));
+    painter.drawLine(QPointF(side - margin, margin), QPointF(margin, side - margin));
+
+    return QIcon(pixmap);
+}
+
+void DockedEditor::useDrawnCloseButton(ads::CDockWidgetTab *tab)
+{
+    QAbstractButton *button = tab->findChild<QAbstractButton *>(QStringLiteral("tabCloseButton"));
+
+    if (button == Q_NULLPTR) {
+        return;
+    }
+
+    paintCloseButton(button, false);
+    button->installEventFilter(this);
+}
+
+void DockedEditor::paintCloseButton(QAbstractButton *button, bool hovered)
+{
+    const QSize iconSize = button->iconSize();
+    const int side = iconSize.width() > 0 ? iconSize.width() : 16;
+
+    // Fixed colors on purpose. The tabs are painted by npp.css with fixed light
+    // colors (grey background, black label), so following the palette would draw
+    // a white cross on a light grey tab whenever macOS is set to dark mode.
+    button->setIcon(drawnCrossIcon(hovered ? QColor(232, 17, 35) : QColor(90, 90, 90), side, button->devicePixelRatioF()));
+}
+
+bool DockedEditor::eventFilter(QObject *watched, QEvent *event)
+{
+    const QEvent::Type type = event->type();
+
+    if (type == QEvent::Enter || type == QEvent::Leave) {
+        if (QAbstractButton *button = qobject_cast<QAbstractButton *>(watched)) {
+            paintCloseButton(button, type == QEvent::Enter);
+        }
+    }
+
+    return QObject::eventFilter(watched, event);
+}
+#endif
+
 void DockedEditor::addEditor(ScintillaNext *editor)
 {
     qInfo(Q_FUNC_INFO);
@@ -182,6 +247,10 @@ void DockedEditor::addEditor(ScintillaNext *editor)
     });
 
     dockWidget->tabWidget()->setToolTip(editor->getToolTip());
+
+#ifdef Q_OS_MAC
+    useDrawnCloseButton(dockWidget->tabWidget());
+#endif
 
     // Set the icon
     if (editor->readOnly()) {
