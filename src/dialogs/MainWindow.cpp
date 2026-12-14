@@ -42,6 +42,7 @@
 #include <QProcess>
 #include <QScreen>
 #include <QFontDatabase>
+#include <QSet>
 
 #ifdef Q_OS_WIN
 #include <QSimpleUpdater.h>
@@ -106,6 +107,10 @@ MainWindow::MainWindow(NotepadNextApplication *app) :
     setAttribute(Qt::WA_DeleteOnClose);
 
     ui->setupUi(this);
+
+#ifdef Q_OS_MAC
+    relocateOptionShortcuts();
+#endif
 
     applyCustomShortcuts();
 
@@ -1030,6 +1035,66 @@ MainWindow::~MainWindow()
 {
     delete ui;
 }
+
+#ifdef Q_OS_MAC
+// On macOS the Option key composes characters: Option+3 is "#" on a UK layout,
+// Option+Shift+( is "[" on a French one. A shortcut that uses Option without
+// Command therefore eats the character the user is trying to type, which is
+// what makes the fold and unfold shortcuts block typing (#667, #814).
+//
+// Move those shortcuts to Command+Option, which macOS leaves free, and keep
+// any that cannot move because the target combination is already in use.
+// Runs before applyCustomShortcuts() so an explicit override in the ini file
+// still wins.
+void MainWindow::relocateOptionShortcuts()
+{
+    const QList<QAction *> actions = findChildren<QAction *>();
+    QSet<QKeySequence> taken;
+
+    for (const QAction *action : actions) {
+        const QList<QKeySequence> shortcuts = action->shortcuts();
+
+        for (const QKeySequence &shortcut : shortcuts) {
+            taken.insert(shortcut);
+        }
+    }
+
+    for (QAction *action : actions) {
+        const QList<QKeySequence> shortcuts = action->shortcuts();
+        QList<QKeySequence> updated;
+        bool changed = false;
+
+        for (const QKeySequence &shortcut : shortcuts) {
+            const Qt::KeyboardModifiers modifiers = shortcut.count() == 1
+                ? shortcut[0].keyboardModifiers()
+                : Qt::NoModifier;
+
+            if (!modifiers.testFlag(Qt::AltModifier) || modifiers.testFlag(Qt::ControlModifier)) {
+                updated.append(shortcut);
+                continue;
+            }
+
+            const QKeySequence relocated(shortcut[0] | Qt::ControlModifier);
+
+            if (taken.contains(relocated)) {
+                qWarning() << "Keeping" << shortcut << "on" << action->objectName()
+                           << "because" << relocated << "is already taken";
+                updated.append(shortcut);
+                continue;
+            }
+
+            taken.remove(shortcut);
+            taken.insert(relocated);
+            updated.append(relocated);
+            changed = true;
+        }
+
+        if (changed) {
+            action->setShortcuts(updated);
+        }
+    }
+}
+#endif
 
 void MainWindow::applyCustomShortcuts()
 {
