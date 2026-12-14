@@ -1884,6 +1884,18 @@ void MainWindow::applyStyleSheet()
     sheet = f.readAll();
     f.close();
 
+#ifdef Q_OS_MAC
+    // The native macOS style gives no feedback for tool bar buttons, and the red
+    // hover fill for the tab close button does not work with the standard close
+    // icon. Kept in a separate file so the other platforms are untouched.
+    QFile macSheet(":/stylesheets/npp-macos.css");
+    qInfo() << "Loading stylesheet:" << macSheet.fileName();
+
+    macSheet.open(QFile::ReadOnly);
+    sheet += macSheet.readAll();
+    macSheet.close();
+#endif
+
     // If there is a "custom.css" file where the ini is located, load it as a style sheet addition
     QString directoryPath = QFileInfo(app->getSettings()->fileName()).absolutePath();
     QString fullPath = QDir(directoryPath).filePath("custom.css");

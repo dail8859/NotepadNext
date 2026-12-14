@@ -1,0 +1,61 @@
+
+/* macOS only. Appended to npp.css, before any user supplied custom.css, so the
+   other platforms keep the appearance they have today and users can still
+   override these rules. */
+
+/* The tab close button. The red fill above turns the whole button into a solid
+   red block on macOS, because the standard close icon already draws its own
+   background. The icon is replaced with a plain cross in DockedEditor, so all
+   that is needed here is a frame that appears on hover. */
+#tabCloseButton
+{
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+}
+
+#tabCloseButton:hover
+{
+    background-color: rgba(232, 17, 35, 30);
+    border: 1px solid rgba(232, 17, 35, 140);
+}
+
+#tabCloseButton:pressed
+{
+    background-color: rgba(232, 17, 35, 70);
+    border: 1px solid rgba(232, 17, 35, 200);
+}
+
+/* Tool bar buttons. The native style leaves them completely unchanged under the
+   pointer, so the only feedback is the tool tip, and a toggled button such as
+   Word Wrap looks the same whether it is on or off. */
+#mainToolBar QToolButton
+{
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 3px;
+}
+
+#mainToolBar QToolButton:hover
+{
+    background-color: rgba(0, 120, 215, 30);
+    border: 1px solid rgba(0, 120, 215, 120);
+}
+
+#mainToolBar QToolButton:pressed
+{
+    background-color: rgba(0, 120, 215, 70);
+    border: 1px solid rgba(0, 120, 215, 190);
+}
+
+#mainToolBar QToolButton:checked
+{
+    background-color: rgba(0, 120, 215, 55);
+    border: 1px solid rgba(0, 120, 215, 150);
+}
+
+#mainToolBar QToolButton:disabled
+{
+    background-color: transparent;
+    border: 1px solid transparent;
+}
