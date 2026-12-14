@@ -1319,6 +1319,16 @@ void MainWindow::closeCurrentFile()
 
 void MainWindow::closeFile(ScintillaNext *editor)
 {
+    // A close request can outlive the editor it refers to. The editor is
+    // destroyed with deleteLater(), and CDockWidget::closeRequested is
+    // delivered as a posted event, so a second request for the same tab (two
+    // quick clicks on its close button, or a close while one is already
+    // queued) arrives after the object is gone and the first thing that reads
+    // it crashes. Only act on an editor the window still holds.
+    if (editor == Q_NULLPTR || !dockedEditor->editors().contains(editor)) {
+        return;
+    }
+
     // Early out. If we aren't exiting on last tab closed, and it exists, there's no point in continuing
     if (!app->getSettings()->exitOnLastTabClosed() && getInitialEditor() != Q_NULLPTR) {
         return;
