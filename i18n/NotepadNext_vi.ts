@@ -1138,7 +1138,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="841"/>
       <source>Show All Characters</source>
-      <translation type="unfinished"/>
+      <translation>Hiển Thị Tất Cả Ký Tự</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="854"/>
@@ -1148,7 +1148,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="862"/>
       <source>Show Wrap Symbol</source>
-      <translation type="unfinished"/>
+      <translation>Hiển Thị Biểu Tượng Bọc</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="875"/>
