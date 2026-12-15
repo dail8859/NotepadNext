@@ -257,7 +257,7 @@
     <message>
       <location filename="../src/docks/EditorInspectorDock.cpp" line="102"/>
       <source>Fold Level</source>
-      <translation type="unfinished"/>
+      <translation>Mức Độ Thu Gọn</translation>
     </message>
     <message>
       <location filename="../src/docks/EditorInspectorDock.cpp" line="103"/>
@@ -385,7 +385,7 @@
     <message>
       <location filename="../src/dialogs/FindReplaceDialog.ui" line="284"/>
       <source>Replace All in &amp;Opened Documents</source>
-      <translation type="unfinished"/>
+      <translation>Thay Thế Tất Cả trong Tài Liệu Đã Mở (&amp;O)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/FindReplaceDialog.ui" line="291"/>
@@ -842,12 +842,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="131"/>
       <source>Line Operations</source>
-      <translation type="unfinished"/>
+      <translation>Thao Tác Dòng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="154"/>
       <source>Blank Operations</source>
-      <translation type="unfinished"/>
+      <translation>Thao Tác Trống</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="160"/>
@@ -892,17 +892,17 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="274"/>
       <source>Show Symbol</source>
-      <translation type="unfinished"/>
+      <translation>Hiển Thị Biểu Tượng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="285"/>
       <source>Fold Level</source>
-      <translation type="unfinished"/>
+      <translation>Mức Độ Thu Gọn</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="299"/>
       <source>Unfold Level</source>
-      <translation type="unfinished"/>
+      <translation>Mức Độ Mở Rộng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="377"/>
@@ -998,7 +998,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="591"/>
       <source>Save &amp;As...</source>
-      <translation type="unfinished"/>
+      <translation>Lưu Dưới Dạng... (&amp;A)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="628"/>
@@ -1103,12 +1103,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="768"/>
       <source>Zoom &amp;In</source>
-      <translation type="unfinished"/>
+      <translation>Phóng To (&amp;I)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="781"/>
       <source>Zoom &amp;Out</source>
-      <translation type="unfinished"/>
+      <translation>Thu Nhỏ (&amp;O)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="789"/>
@@ -1133,7 +1133,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="828"/>
       <source>Show End of Line</source>
-      <translation type="unfinished"/>
+      <translation>Hiển Thị Hết Dòng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="841"/>
@@ -1183,12 +1183,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="916"/>
       <source>Find &amp;Next</source>
-      <translation type="unfinished"/>
+      <translation>Tìm Tiếp Theo (&amp;N)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="924"/>
       <source>Find &amp;Previous</source>
-      <translation type="unfinished"/>
+      <translation>Tìm Kiếm Trước Đó (&amp;P)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="937"/>
@@ -1254,17 +1254,17 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="69"/>
       <source>&amp;Export As</source>
-      <translation type="unfinished"/>
+      <translation>Xuất Dưới Dạng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="207"/>
       <source>&amp;Search</source>
-      <translation type="unfinished"/>
+      <translation>Tìm kiếm (&amp;S)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="328"/>
       <source>&amp;Language</source>
-      <translation type="unfinished"/>
+      <translation>Ngôn ngữ (&amp;L)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="333"/>
@@ -1279,32 +1279,32 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="350"/>
       <source>&amp;Help</source>
-      <translation type="unfinished"/>
+      <translation>Trợ giúp (&amp;H)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="361"/>
       <source>E&amp;ncoding</source>
-      <translation type="unfinished"/>
+      <translation>Mã hóa (&amp;n)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="599"/>
       <source>Save a Cop&amp;y As...</source>
-      <translation type="unfinished"/>
+      <translation>Lưu Bản Sao Thành... (&amp;y)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="608"/>
       <source>Sa&amp;ve All</source>
-      <translation type="unfinished"/>
+      <translation>Lưu Tất Cả (&amp;v)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="616"/>
       <source>&amp;Select All</source>
-      <translation type="unfinished"/>
+      <translation>Chọn Tất Cả (&amp;S)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="642"/>
       <source>&amp;Rename...</source>
-      <translation type="unfinished"/>
+      <translation>Đổi tên... (&amp;R)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1040"/>
@@ -1314,12 +1314,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1065"/>
       <source>&amp;Print...</source>
-      <translation type="unfinished"/>
+      <translation>In... (&amp;P)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1073"/>
       <source>Open Folder as &amp;Workspace...</source>
-      <translation type="unfinished"/>
+      <translation>Thư Mục như là Không Gian Làm Việc... (&amp;W)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1078"/>
@@ -1460,102 +1460,102 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1267"/>
       <source>Fold Level 1</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 1</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1275"/>
       <source>Fold Level 2</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 2</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1283"/>
       <source>Fold Level 3</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 3</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1291"/>
       <source>Fold Level 4</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 4</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1299"/>
       <source>Unfold Level 1</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 1</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1307"/>
       <source>Unfold Level 2</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 2</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1315"/>
       <source>Unfold Level 3</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 3</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1323"/>
       <source>Unfold Level 4</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 4</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1331"/>
       <source>Fold All</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Tất Cả</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1339"/>
       <source>Unfold All</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Tất Cả</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1347"/>
       <source>Fold Level 5</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 5</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1355"/>
       <source>Fold Level 6</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 6</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1363"/>
       <source>Fold Level 7</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 7</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1371"/>
       <source>Fold Level 8</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 8</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1379"/>
       <source>Fold Level 9</source>
-      <translation type="unfinished"/>
+      <translation>Thu Gọn Cấp Độ 9</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1387"/>
       <source>Unfold Level 5</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 5</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1395"/>
       <source>Unfold Level 6</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 6</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1403"/>
       <source>Unfold Level 7</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 7</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1411"/>
       <source>Unfold Level 8</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 8</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1419"/>
       <source>Unfold Level 9</source>
-      <translation type="unfinished"/>
+      <translation>Mở Rộng Cấp Độ 9</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1427"/>
@@ -1586,38 +1586,38 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1461"/>
       <source>Mark Style 1</source>
-      <translation type="unfinished"/>
+      <translation>Đánh Dấu Kiểu 1</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1469"/>
       <source>Mark Style 2</source>
-      <translation type="unfinished"/>
+      <translation>Đánh Dấu Kiểu 2</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1477"/>
       <source>Clear Style 1</source>
-      <translation type="unfinished"/>
+      <translation>Xóa Kiểu 1</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1485"/>
       <source>Clear Style 2</source>
-      <translation type="unfinished"/>
+      <translation>Xóa Kiểu 2</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1493"/>
       <source>Mark Style 3</source>
-      <translation type="unfinished"/>
+      <translation>Đánh Dấu Kiểu 3</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1501"/>
       <source>Clear Style 3</source>
-      <translation type="unfinished"/>
+      <translation>Xóa Kiểu 3</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1509"/>
       <location filename="../src/dialogs/MainWindow.ui" line="1512"/>
       <source>Clear All Styles</source>
-      <translation type="unfinished"/>
+      <translation>Xóa Tất Cả Kiểu</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1517"/>
@@ -1627,7 +1627,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1522"/>
       <source>Remove Consecutive Duplicate Lines</source>
-      <translation type="unfinished"/>
+      <translation>Xóa Các Dòng Trùng Lặp Liên Tiếp</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1527"/>
@@ -1652,17 +1652,17 @@
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1547"/>
       <source>Sort Lines by Length Ascending</source>
-      <translation type="unfinished"/>
+      <translation>Sắp Xếp Các Dòng theo Độ Dài Tăng Dần</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1552"/>
       <source>Sort Lines by Length Descending</source>
-      <translation type="unfinished"/>
+      <translation>Sắp Xếp Các Dòng theo Độ Dài Giảm Dần</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1557"/>
       <source>Reverse Line Order</source>
-      <translation type="unfinished"/>
+      <translation>Đảo Ngược Thứ Tự Dòng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.ui" line="1562"/>
@@ -1702,12 +1702,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="481"/>
       <source>Line Number (1 - %1)</source>
-      <translation type="unfinished"/>
+      <translation>Số Dòng (1 - %1)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="819"/>
       <source>Stop Recording</source>
-      <translation type="unfinished"/>
+      <translation>Dừng Ghi</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="924"/>
@@ -1727,7 +1727,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1206"/>
       <source>&lt;b&gt;%1&lt;/b&gt; does not exist. Do you want to create it?</source>
-      <translation type="unfinished"/>
+      <translation>&lt;b&gt;%1&lt;/b&gt; không tồn tại. Bạn muốn tạo nó?</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2021"/>
@@ -1737,7 +1737,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1285"/>
       <source>Open Folder as Workspace</source>
-      <translation type="unfinished"/>
+      <translation>Mở Thư Mục dưới dạng Không Gian Làm Việc</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1308"/>
@@ -1748,12 +1748,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1308"/>
       <source>Are you sure you want to reload &lt;b&gt;%1&lt;/b&gt;? Any unsaved changes will be lost.</source>
-      <translation type="unfinished"/>
+      <translation>Bạn có chắc muốn tải lại &lt;b&gt;%1&lt;/b&gt;? Mọi thay đổi chưa được lưu sẽ bị mất.</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1480"/>
       <source>Save a Copy As</source>
-      <translation type="unfinished"/>
+      <translation>Lưu Bản Sao Dưới Dạng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1565"/>
@@ -1829,12 +1829,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1996"/>
       <source>Timeout error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi hết thời gian chờ</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1997"/>
       <source>Unspecified error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi không xác định</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1998"/>
@@ -1849,12 +1849,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2000"/>
       <source>Position error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi vị trí</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2001"/>
       <source>Resize error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi thay đổi kích thước</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2002"/>
@@ -1869,7 +1869,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2004"/>
       <source>Unknown error (%1)</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi không xác định (%1)</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2007"/>
@@ -1884,17 +1884,19 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2014"/>
       <source>Zoom: %1%</source>
-      <translation type="unfinished"/>
+      <translation>Thu phóng: 1%</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2026"/>
       <source>Save changes to &lt;b&gt;%1&lt;/b&gt;?</source>
-      <translation type="unfinished"/>
+      <translation>Lưu các thay đổi vào &lt;b&gt;%1&lt;/b&gt;?</translation>
     </message>
     <message numerus="yes">
       <location filename="../src/dialogs/MainWindow.cpp" line="2027"/>
       <source>There are %n files with unsaved changes. Save them?</source>
-      <translation type="unfinished"/>
+      <translation>
+        <numerusform>Có %n tệp với các thay đổi chưa lưu. Lưu chúng?</numerusform>
+      </translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2030"/>
@@ -1914,7 +1916,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2228"/>
       <source>No updates are available at this time.</source>
-      <translation type="unfinished"/>
+      <translation>Hiện tại chưa có thông tin cập nhật nào.</translation>
     </message>
   </context>
   <context>
@@ -1957,7 +1959,7 @@
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="89"/>
       <source>Recenter find/replace dialog when opened</source>
-      <translation type="unfinished"/>
+      <translation>Đặt lại vị trí trung tâm hộp thoại tìm/thay thế khi mở.</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="96"/>
@@ -1972,7 +1974,7 @@
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="123"/>
       <source>Exit on last tab closed</source>
-      <translation type="unfinished"/>
+      <translation>Thoát khi tab cuối cùng được đóng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="132"/>
@@ -2002,22 +2004,22 @@
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="198"/>
       <source>Default Language</source>
-      <translation type="unfinished"/>
+      <translation>Ngôn Ngữ Mặc Định</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="210"/>
       <source>Highlight URLs</source>
-      <translation type="unfinished"/>
+      <translation>Tô Sáng Các URL</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="217"/>
       <source>Show Line Numbers</source>
-      <translation type="unfinished"/>
+      <translation>Hiển Thị Số Dòng</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="224"/>
       <source>Auto Completion</source>
-      <translation type="unfinished"/>
+      <translation>Tự Động Hoàn Thành</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="231"/>
@@ -2028,12 +2030,12 @@
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="237"/>
       <source>Follow Current Document</source>
-      <translation type="unfinished"/>
+      <translation>Theo Tài Liệu Hiện Tại</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="244"/>
       <source>Last Used Directory</source>
-      <translation type="unfinished"/>
+      <translation>Thư Mục Dùng Gần Đây</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="263"/>
@@ -2048,7 +2050,7 @@
     <message>
       <location filename="../src/dialogs/PreferencesDialog.ui" line="306"/>
       <source>An application restart is required to apply certain settings.</source>
-      <translation type="unfinished"/>
+      <translation>Cần phải khởi động lại ứng dụng để áp dụng một số cài đặt nhất định.</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.cpp" line="56"/>
@@ -2058,7 +2060,7 @@
     <message>
       <location filename="../src/dialogs/PreferencesDialog.cpp" line="56"/>
       <source>This feature is experimental and it should not be considered safe for critically important work. It may lead to possible data loss. Use at your own risk.</source>
-      <translation type="unfinished"/>
+      <translation>Tính năng này đang trong giai đoạn thử nghiệm và không nên được coi là an toàn cho các công việc quan trọng. Nó có thể dẫn đến mất dữ liệu. Sử dụng với rủi ro của riêng bạn.</translation>
     </message>
     <message>
       <location filename="../src/dialogs/PreferencesDialog.cpp" line="85"/>
