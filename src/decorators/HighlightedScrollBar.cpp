@@ -99,15 +99,20 @@ void HighlightedScrollBar::drawIndicator(QPainter &p, int indicator)
 
 void HighlightedScrollBar::drawCursors(QPainter &p)
 {
+    // Black ticks vanish on a dark scrollbar; use white ones there.
+    const bool darkBar = palette().color(QPalette::Window).lightness() < 128;
+    const QColor selectionColor = darkBar ? QColor(255, 255, 255, 40) : CURSOR_SELECTION_COLOR;
+    const QColor caretColor = darkBar ? QColor(255, 255, 255, 170) : CURSOR_CARET_COLOR;
+
     for (int i = 0; i < editor->selections() ; i++) {
         int startCaretY = posToScrollBarY(editor->selectionNCaret(i));
         int startAnchorY = posToScrollBarY(editor->selectionNAnchor(i));
 
         if (startCaretY != startAnchorY) {
-            drawTickMark(p, startAnchorY, startCaretY - startAnchorY, CURSOR_SELECTION_COLOR);
+            drawTickMark(p, startAnchorY, startCaretY - startAnchorY, selectionColor);
         }
 
-        drawTickMark(p, startCaretY, DEFAULT_TICK_HEIGHT, CURSOR_CARET_COLOR);
+        drawTickMark(p, startCaretY, DEFAULT_TICK_HEIGHT, caretColor);
     }
 }
 
