@@ -1779,7 +1779,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1612"/>
       <source>Error Deleting File</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi Khi Xóa Tệp</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1612"/>
@@ -1839,7 +1839,7 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1998"/>
       <source>Remove error</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi xóa</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="1999"/>
@@ -1874,12 +1874,12 @@
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2007"/>
       <source>Error Saving File</source>
-      <translation type="unfinished"/>
+      <translation>Lỗi Khi Lưu Tệp</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2008"/>
       <source>An error occurred when saving &lt;b&gt;%1&lt;/b&gt;&lt;br&gt;&lt;br&gt;Error: %2</source>
-      <translation type="unfinished"/>
+      <translation>Đã xảy ra lỗi khi lưu &lt;b&gt;%1&lt;/b&gt;&lt;br&gt;&lt;br&gt;Lỗi: %2</translation>
     </message>
     <message>
       <location filename="../src/dialogs/MainWindow.cpp" line="2014"/>
