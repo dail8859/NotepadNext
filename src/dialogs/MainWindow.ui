@@ -309,6 +309,7 @@
      <addaction name="actionUnfoldLevel9"/>
     </widget>
     <addaction name="actionFullScreen"/>
+    <addaction name="actionAlwaysOnTop"/>
     <addaction name="separator"/>
     <addaction name="menuShowSymbol"/>
     <addaction name="menuZoom"/>
@@ -420,6 +421,7 @@
    <addaction name="actionWordWrap"/>
    <addaction name="actionShowAllCharacters"/>
    <addaction name="actionShowIndentGuide"/>
+   <addaction name="actionAlwaysOnTop"/>
    <addaction name="separator"/>
    <addaction name="actionMacroRecording"/>
    <addaction name="actionPlayback"/>
@@ -938,6 +940,19 @@
    </property>
    <property name="shortcut">
     <string notr="true">Ctrl+H</string>
+   </property>
+  </action>
+  <action name="actionAlwaysOnTop">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>:/icons/pin.svg</normaloff>
+    </iconset>
+   </property>
+   <property name="text">
+    <string>Always on Top</string>
    </property>
   </action>
   <action name="actionFullScreen">
