@@ -653,6 +653,11 @@ MainWindow::MainWindow(NotepadNextApplication *app) :
         dockedEditor->currentDockArea()->setCurrentIndex(index >= 0 ? index : total - 1);
     });
 
+    connect(ui->actionAlwaysOnTop, &QAction::toggled, this, [this](bool checked) {
+        setWindowFlag(Qt::WindowStaysOnTopHint, checked);
+        show();
+    });
+
     ui->pushExitFullScreen->setParent(this); // This is important
     ui->pushExitFullScreen->setVisible(false);
     connect(ui->pushExitFullScreen, &QPushButton::clicked, ui->actionFullScreen, &QAction::trigger);
