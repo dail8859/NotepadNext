@@ -330,13 +330,17 @@ void FindReplaceDialog::replace()
         convertToExtended(replaceText);
     }
 
-    if (finder->replaceSelectionIfMatch(replaceText)) {
+    const FindResult replacement = finder->replaceSelectionIfMatch(replaceText);
+    if (replacement) {
+        editor->setSelection(replacement.range.cpMax, replacement.range.cpMax);
         showMessage(tr("1 occurrence was replaced"), "blue");
     }
 
     FindResult result = finder->findNext();
 
-    if (result) {
+    // A wrapped search must not select text that was just inserted.
+    const bool wrappedIntoReplacement = replacement && result.wrapped && result.range.cpMax > replacement.range.cpMin;
+    if (result && !wrappedIntoReplacement) {
         editor->goToRange(result.range);
     }
     else {
